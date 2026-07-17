@@ -1,0 +1,5 @@
+Implementar actualizaciones y parches automáticos en el servidor.
+Utilizar autenticación multifactor (MFA) para cuentas administrativas.
+Realizar pruebas y simulacros periódicos de restauración de datos.
+Desactivar servicios, puertos y funciones del sistema que no se utilicen.
+Ocultar o enmascarar las firmas y versiones del software del servidor frente al público.
